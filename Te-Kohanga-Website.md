@@ -8,4 +8,8 @@ Te Kohanga is a class for special Needs and Special Educational students, every 
 <img width="159" height="119" alt="789444262_10165650982086468_7675838106926648343_n" src="https://github.com/user-attachments/assets/4b7539ab-c9dd-4bdc-921b-d6ad62bf43d2" />
 <img width="110" height="147" alt="789424952_10165650980866468_1770605803658873831_n" src="https://github.com/user-attachments/assets/9254bb9f-855b-438a-92b7-f77b69433aa8" />
 <img width="110" height="147" alt="789347918_10165650981006468_8619559048434910912_n" src="https://github.com/user-attachments/assets/8fff67ab-f994-4971-b092-b940fcaf66b9" />
-<img width="110" height="147" alt="787942218_10165650981221468_3105748252229085856_n" src="https://github.com/user-attachments/assets/c48f3c98-cc79-47d2-9426-7e30f5e1a85b" />
+<img width="110" height="147" alt="787942218_1
+<img width="110" height="147" alt="790505808_10165655665101468_4207464580980724475_n" src="https://github.com/user-attachments/assets/6adc2eec-172b-41cc-8b29-63191a2a6719" />
+0165650981221468_3105748252229085856_n" src="https://github.com/user-attachments/assets/c48f3c98-cc79-47d2-9426-7e30f5e1a85b" />
+<img width="110" height="147" alt="791326292_10165655665261468_2551026379505614328_n" src="https://github.com/user-attachments/assets/4ac2f40a-3cfc-4799-8a2f-a2f752f005c4" />
+<img width="159" height="119" alt="790146511_10165655665661468_311450030325804029_n" src="https://github.com/user-attachments/assets/ac88d1b1-bcae-48b9-8299-f4e2be5d2faa" />
